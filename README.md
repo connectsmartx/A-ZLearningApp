@@ -1,4 +1,3 @@
-# A-ZLearningApp
 Privacy policy
 
 **A-Z Kids Learning App** does not collect, store, or share any personal data.
@@ -14,4 +13,4 @@ Privacy policy
 This app is designed specifically for children and is safe for all ages. It complies with the Children's Online Privacy Protection Act (COPPA).
 
 ### Contact
-If you have any questions, please contact: [your-email@gmail.com](mailto:your-email@gmail.com)
+If you have any questions, please contact: [arjunvarma93983@gmail.com](mailto:arjunvarma93983@gmail.com)

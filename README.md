@@ -3,7 +3,6 @@ Privacy policy
 **A-Z Kids Learning App** does not collect, store, or share any personal data.
 
 ### Our Privacy Commitment
-Your privacy policy MUST now mention:
 - App contains advertisements
 - Ads are served by Google AdMob
 - Child-directed treatment is applied (COPPA)

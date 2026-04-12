@@ -3,14 +3,13 @@ Privacy policy
 **A-Z Kids Learning App** does not collect, store, or share any personal data.
 
 ### Our Privacy Commitment
-* **No internet access:** The app functions entirely offline.
-* **No ads:** There are no third-party advertisements.
-* **No analytics:** We do not track user behavior or app usage.
-* **No login:** No account creation is required.
-* **No data collection:** We do not access your contacts, camera, or location.
-
+Your privacy policy MUST now mention:
+- App contains advertisements
+- Ads are served by Google AdMob
+- Child-directed treatment is applied (COPPA)
+- No personal data collected from children
 ### Child Safety
 This app is designed specifically for children and is safe for all ages. It complies with the Children's Online Privacy Protection Act (COPPA).
 
 ### Contact
-If you have any questions, please contact: [arjunvarma93983@gmail.com](mailto:arjunvarma93983@gmail.com)
+If you have any questions, please contact: [multitechinnovations2024@gmail.com](mailto:multitechinnovations2024@gmail.com)
